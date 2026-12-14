@@ -11,7 +11,7 @@
 
 ## 🍪 About me
 
-Hey! I'm **Bob Bobinger**, also known as **CookieBob/MarioH1919**. I love turning ideas into code — whether it's web apps, tools, or games. I'm always baking up something new and always happy to learn.
+Hey! I'm **Bob Bobinger**, also known as **CookieBob/itsCookieBob**. I love turning ideas into code — whether it's web apps, tools, or games. I'm always baking up something new and always happy to learn.
 
 - 🔭 I'm currently working on projects at **[CookieBob Programming](https://github.com/CookieBob-Programming)**
 - 🌱 Constantly exploring new technologies and sharpening my skills
@@ -21,14 +21,14 @@ Hey! I'm **Bob Bobinger**, also known as **CookieBob/MarioH1919**. I love turnin
 ## 📊 GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=MarioH1919&theme=transparent&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=E8A87C&icon_color=E8A87C&text_color=C9BBA8&bg_color=1E1712" alt="GitHub stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=itsCookieBob&theme=transparent&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=E8A87C&icon_color=E8A87C&text_color=C9BBA8&bg_color=1E1712" alt="GitHub stats" />
 </div>
 
-<div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MarioH1919&amp;background=3a1d0e&amp;border=7a4a21&amp;stroke=8a5a2b&amp;ring=d8943f&amp;fire=d8943f&amp;currStreakNum=fff4dd&amp;sideNums=ffeec9&amp;currStreakLabel=fff4dd&amp;sideLabels=ffeec9&amp;dates=e0cdb2" alt="GitHub Streak"/></div>
+<div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=itsCookieBob&amp;background=3a1d0e&amp;border=7a4a21&amp;stroke=8a5a2b&amp;ring=d8943f&amp;fire=d8943f&amp;currStreakNum=fff4dd&amp;sideNums=ffeec9&amp;currStreakLabel=fff4dd&amp;sideLabels=ffeec9&amp;dates=e0cdb2" alt="GitHub Streak"/></div>
 
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MarioH1919&layout=compact&theme=transparent&hide_border=true&title_color=E8A87C&text_color=C9BBA8&bg_color=1E1712" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsCookieBob&layout=compact&theme=transparent&hide_border=true&title_color=E8A87C&text_color=C9BBA8&bg_color=1E1712" alt="Top languages" />
 </div>
 
 ## 🚀 Find me here
@@ -61,5 +61,5 @@ Hey! I'm **Bob Bobinger**, also known as **CookieBob/MarioH1919**. I love turnin
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MarioH1919&color=E8A87C&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=itsCookieBob&color=E8A87C&style=flat-square" alt="Profile views" />
 </p>
